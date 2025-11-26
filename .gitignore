@@ -1,0 +1,16 @@
+# Build artifacts
+/out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Sensitive config
+db.properties
+.env
